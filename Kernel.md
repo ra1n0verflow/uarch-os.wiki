@@ -38,3 +38,14 @@ KFB (Kernel Fast Boot) Mode is the Kernel's internal Diagnostics / Recovery mode
 Hold down the A and C buttons (both buttons on the each edge of the M5 Core) then press the reset button on the side of the Core or use serial to reboot, keep the buttons held down until the normal white boot screen is just a black screen with a progress bar and the kernel icon, release them and wait for the diagnostics to load (Usually very fast), once done you will have your terminal and use serial to restore what ever you want.
 
 _**Note: Bluetoothctl and NetworkManager Services will not be started in KFB mode, you will have to manually start it with a command in a later kernel update**_
+
+For the bluetoothctl and networkmanager information refer to the [Services](https://github.com/ra1n0verflow/uarch-os/wiki/Services) page
+
+# Bitmap Logo
+The bitmap logo is the main Kernel's logo that gets displayed on all kernel tasks. This includes the Main Bootup, KFB mode, and during a Boot Failiure (Blue screen).
+
+_Fun Fact: The bitmap logo is the checkra1n logo as the entire OS is inspred by the checkmate (checkm8) IOS exploit, PongoOS and Check4rain. The pongoOS refence is easily noticable on boot up_
+
+The Logo is unfortunately unable to be edited in software, the logo is burned directly into the kernel code and cannot be changed without a full build of the Kernel's BIN file and flashed to the hardware.
+
+Logo can be viewed at `boot/bitmap.cpp` in SRC (coming soon) and rendered with `boot/renderer.cpp` with the RenderBitmap Function. The logo color changes too based on the background
