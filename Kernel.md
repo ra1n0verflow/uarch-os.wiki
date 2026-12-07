@@ -16,7 +16,7 @@ There are scenarios where the Kernel can get confused and crash. a few of these 
 
 Bug Reported on **`12/4/26`**
 
-The crash can be caused by ejecting the SD card mid boot, usually after root gets mounted and before initramfs gets read, when initramfs is getting ready to be read the kernel gets into a wall as ENODEV (errno=19, No such Device) gets returned, since there is no initramfs and the kernel wasnt built to hanlde ENODEV returns it panics and bluescreens
+The crash can be caused by ejecting the SD card mid boot, usually after root gets mounted and before initramfs gets read, when initramfs is getting ready to be read the kernel gets into a wall as ENODEV (errno=19, No such Device) gets returned, since there is no initramfs and the kernel wasnt built to handle ENODEV returns it panics and bluescreens
 
 ***
 
