@@ -26,7 +26,7 @@ Bug Reported on **`12/4/26`**
 
 The crash can be caused by using the serial console to remove the initramfs.uarch file and using the touch command to make an empty initramfs.uarch file, when you reboot and initramfs gets executed theres no commands so the system cant boot and bluescreens as a catch.
 
-**_This is not a bug! this is built into the kernel. Initramfs can be restored on KFB_**
+**_Initramfs can be restored on KFB Mode_**
 
 
 
